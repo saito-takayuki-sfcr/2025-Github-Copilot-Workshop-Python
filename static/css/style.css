@@ -1,0 +1,101 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+.pomodoro-container {
+    background: #f8f8ff;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 32px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #333;
+}
+.timer-circle {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin-bottom: 16px;
+}
+.timer-display {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #222;
+}
+.timer-state {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 18px;
+}
+.button-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.start-btn {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(102,126,234,0.12);
+}
+.reset-btn {
+    background: #fff;
+    color: #667eea;
+    border: 2px solid #667eea;
+    border-radius: 24px;
+    padding: 10px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(102,126,234,0.08);
+}
+.progress-panel {
+    background: #eef1fa;
+    border-radius: 16px;
+    padding: 18px 12px;
+    width: 100%;
+    margin-top: 18px;
+}
+.progress-title {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+.progress-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.progress-count, .progress-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.progress-number {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #667eea;
+}
+.progress-label {
+    font-size: 0.9rem;
+    color: #888;
+}
